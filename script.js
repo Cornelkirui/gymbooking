@@ -23,7 +23,21 @@ console.log("rendering classes...");
 
     classesEl.textContent = "";
     
-
-    
-
 }
+for (const c of visible) {
+    console.log("displaying class:", c.name);
+    const remaining = c.slots - c.booked;
+    const isfull = remaining === 0;
+    console.log("raimining slots:", remaining, "is full:", isfull);
+    console.log("is class full:", isfull);
+    const card = document.createElement("div");
+    card.className = "card";
+     if (isfull) {
+        card.classList.add("full");
+        console.log(c.name, "is full booked.");
+        const tittle = document.createElement("h3");
+        tittle.textContent = `${c.name} -${c.day} ${c.time} (${c.trainer})`;
+        
+    }
+        
+    }
