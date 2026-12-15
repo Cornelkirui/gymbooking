@@ -55,3 +55,23 @@ for (const c of visible) {
         console.log("Booking progress:", fill.style.width);
   }
 }
+const btn = document.createElement("button");
+    btn.textContent = "Book";
+    btn.disabled = isFull;
+
+    btn.addEventListener("click", () => {
+      console.log("Booking clicked:", c.name);
+
+      if (c.booked >= c.slots) {
+        console.log("Booking failed: class is full.");
+        return;
+      }
+      c.booked += 1;
+
+      console.log("Updated bookings:", c.booked);
+      console.log("Remaining slots:", c.slots - c.booked);
+
+      render();
+    });
+    card.append(title, slotsText, track, btn);
+    classesEl.append(card);
