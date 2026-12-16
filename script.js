@@ -30,7 +30,7 @@ function render() {
     console.log("visible classes:", visible);
 
     classesEl.textContent = "";
-}
+
     for (const c of visible) {
 
         console.log("displaying class:", c.name);
