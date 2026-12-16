@@ -75,3 +75,13 @@ const btn = document.createElement("button");
     });
     card.append(title, slotsText, track, btn);
     classesEl.append(card);
+    
+     const totalFree = visible.reduce(
+      (sum, c) => sum + (c.slots - c.booked),
+      0
+    );
+
+    summaryEl.textContent =
+    `showing ${visible.length} classes _ free slots: ${totalFree}`;
+
+    console.log("summary Updated:", totalFree);
