@@ -75,7 +75,6 @@ const btn = document.createElement("button");
     });
     card.append(title, slotsText, track, btn);
     classesEl.append(card);
-<<<<<<< HEAD
     
      const totalFree = visible.reduce(
       (sum, c) => sum + (c.slots - c.booked),
@@ -85,10 +84,4 @@ const btn = document.createElement("button");
     summaryEl.textContent =
     `showing ${visible.length} classes _ free slots: ${totalFree}`;
 
-    console.log("summary Updated:", totalFree);
-=======
-
-    card.append(title, slotsText, track, btn);
-    classesEl.append(card);
-
->>>>>>> 608424d (updating my script js)
+    console.log("summary Updated:", totalFree)
